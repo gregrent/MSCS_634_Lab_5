@@ -1,7 +1,7 @@
 # Lab 5: Clustering Techniques Using DBSCAN and Hierarchical Clustering
 
 ## Purpose of the Lab
-The purpose of this lab was to explore and compare two major clustering techniques: Hierarchical Clustering and DBSCAN—using the Wine dataset. By standardizing the features, visualizing cluster structures, and experimenting with different parameters, the lab aimed to show how each algorithm groups data, handles noise, and reveals underlying patterns in chemical composition measurements. This hands‑on approach helps build intuition for when and why certain clustering methods are more effective.
+The purpose of this lab was to explore and compare two major clustering techniques: Hierarchical Clustering and DBSCAN, using the Wine dataset. By standardizing the features, visualizing cluster structures, and experimenting with different parameters, the lab aimed to show how each algorithm groups data, handles noise, and reveals underlying patterns in chemical composition measurements. This hands‑on approach helps build intuition for when and why certain clustering methods are more effective.
 
 ---
 
